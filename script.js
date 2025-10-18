@@ -1,5 +1,3 @@
-// Get references to all necessary HTML elements
-const apiKey = 'f2b4c95b97346b8fba0d31469341d752'; // Replace with your actual OpenWeatherMap API key
 
 const cityInput = document.getElementById('city-input');
 const searchBtn = document.getElementById('search-btn');
